@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://my-self-eta.vercel.app/"><img src="assets/btn-portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://omparihar.vercel.app/"><img src="assets/btn-portfolio.svg" height="36" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/salvatoreom/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
   <a href="mailto:omparihar0001@gmail.com"><img src="assets/btn-email.svg" height="36" alt="Email" /></a>
   <a href="https://drive.google.com/file/d/1Ekw61-SLptulp-aro2KAOrDTU44lKVcI/view"><img src="assets/btn-resume.svg" height="36" alt="Résumé" /></a>
